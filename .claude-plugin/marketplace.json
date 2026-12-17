@@ -1,0 +1,19 @@
+{
+  "name": "clay-gtm",
+  "owner": {
+    "name": "meshi6"
+  },
+  "metadata": {
+    "description": "GTM skills built on the Clay CLI"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-aeo-prospects",
+      "source": "./plugins/linkedin-aeo-prospects",
+      "description": "Find your warmest LinkedIn connections who likely need AEO, enriched with Clay.",
+      "version": "0.2.0",
+      "category": "sales",
+      "keywords": ["clay", "linkedin", "aeo", "prospecting"]
+    }
+  ]
+}

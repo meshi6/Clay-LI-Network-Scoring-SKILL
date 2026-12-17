@@ -1,0 +1,22 @@
+{
+  "name": "linkedin-aeo-prospects",
+  "version": "0.2.0",
+  "description": "Find your warmest LinkedIn connections who likely need AEO (AI search visibility). Ranks your network by real relationship strength from your LinkedIn export, enriches the closest founders/marketers with Clay, checks competitors and AI-search visibility, and writes a ranked CSV with personal openers.",
+  "author": {
+    "name": "meshi6",
+    "url": "https://github.com/meshi6"
+  },
+  "keywords": [
+    "clay",
+    "linkedin",
+    "aeo",
+    "geo",
+    "ai-search",
+    "warm-leads",
+    "prospecting",
+    "gtm"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/meshi6/clay-GTM-SKILL/tree/main/plugins/linkedin-aeo-prospects",
+  "repository": "https://github.com/meshi6/clay-GTM-SKILL"
+}
